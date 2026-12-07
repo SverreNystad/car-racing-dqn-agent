@@ -998,9 +998,9 @@ nvidia-cusparse-cu12==12.5.10.65 ; platform_machine == 'x86_64' and sys_platform
     --hash=sha256:221c73e7482dd93eda44e65ce567c031c07e2f93f6fa0ecd3ba876a195023e83 \
     --hash=sha256:73060ce019ac064a057267c585bf1fd5a353734151f87472ff02b2c5c9984e78 \
     --hash=sha256:9e487468a22a1eaf1fbd1d2035936a905feb79c4ce5c2f67626764ee4f90227c
-nvidia-nccl-cu12==2.29.7 ; platform_machine == 'x86_64' and sys_platform == 'linux' \
-    --hash=sha256:0cf032ee22b560447daf0456108a75e32bd74a4de6c6b64725637a359fa48cd8 \
-    --hash=sha256:ecd0a012051abc20c1aa87328841efa8cade3ced65803046e38c2f03c0891fea
+nvidia-nccl-cu12==2.32.7 ; platform_machine == 'x86_64' and sys_platform == 'linux' \
+    --hash=sha256:814a4256857807a5031ef4929a02af8201ec9747ad2650f0ab09dc6852f719a9 \
+    --hash=sha256:bd5afed3ab97da24cfa7986abf061f84cb651f507d6b46ab12a0518f45cf5a4b
 nvidia-nvjitlink-cu12==12.9.86 ; platform_machine == 'x86_64' and sys_platform == 'linux' \
     --hash=sha256:994a05ef08ef4b0b299829cde613a424382aff7efb08a7172c1fa616cc3af2ca \
     --hash=sha256:cc6fcec260ca843c10e34c936921a1c426b351753587fdd638e8cff7b16bb9db \
